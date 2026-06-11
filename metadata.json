@@ -1,0 +1,6 @@
+{
+  "name": "Lumina AI",
+  "description": "Premium AI creative platform for image analysis and prompt generation. Upload images to generate detailed prompts, captions, and explore templates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
